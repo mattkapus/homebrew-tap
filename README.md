@@ -8,8 +8,8 @@ Install Matthew Kapus’s prebuilt Tunnel Screensaver on an **Apple silicon Mac 
 2. In Terminal, add the tap and trust this cask once. If you already use this tap, run `brew update` first.
 
    ```sh
-   brew tap mattkapus/tap
-   brew trust --cask mattkapus/tap/tunnel-screensaver
+   brew tap tunnel-screensaver/tap
+   brew trust --cask tunnel-screensaver/tap/tunnel-screensaver
    ```
 
 3. Install the screensaver.
@@ -19,6 +19,12 @@ Install Matthew Kapus’s prebuilt Tunnel Screensaver on an **Apple silicon Mac 
    ```
 
 4. Open **System Settings → Wallpaper → Screen Saver → Other** and select **Tunnel Screensaver**. Click **Options** to see it run.
+
+If Homebrew reports that the cask exists in multiple taps, use the project tap explicitly.
+
+```sh
+brew install --cask tunnel-screensaver/tap/tunnel-screensaver
+```
 
 The build is locally signed and has no Apple notarization. If macOS asks for approval, follow the screensaver’s **Open Anyway** instructions. [macOS approval steps](https://github.com/mattkapus/tunnel-screensaver#if-macos-asks-for-approval)
 
@@ -43,6 +49,6 @@ brew uninstall --cask tunnel-screensaver
 The original formula builds version 1.0.0 locally using Xcode and its Metal Toolchain. [Source and manual build guide](https://github.com/mattkapus/tunnel-screensaver#build-the-screensaver)
 
 ```sh
-brew install --formula mattkapus/tap/tunnel-screensaver
+brew install --formula tunnel-screensaver/tap/tunnel-screensaver
 tunnel-screensaver-install
 ```
