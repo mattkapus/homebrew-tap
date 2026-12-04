@@ -26,7 +26,7 @@ If Homebrew reports that the cask exists in multiple taps, use the project tap e
 brew install --cask tunnel-screensaver/tap/tunnel-screensaver
 ```
 
-The build is locally signed and has no Apple notarization. If macOS asks for approval, follow the screensaver’s **Open Anyway** instructions. [macOS approval steps](https://github.com/mattkapus/tunnel-screensaver#if-macos-asks-for-approval)
+The build is locally signed and has no Apple notarization. If macOS asks for approval, follow the screensaver’s **Open Anyway** instructions. [macOS approval steps](https://github.com/tunnel-screensaver/tunnel-screensaver#if-macos-asks-for-approval)
 
 ## Update or remove
 
@@ -46,7 +46,7 @@ brew uninstall --cask tunnel-screensaver
 
 ## Build from source
 
-The original formula builds version 1.0.0 locally using Xcode and its Metal Toolchain. [Source and manual build guide](https://github.com/mattkapus/tunnel-screensaver#build-the-screensaver)
+The original formula builds version 1.0.0 locally using Xcode and its Metal Toolchain. [Source and manual build guide](https://github.com/tunnel-screensaver/tunnel-screensaver#build-the-screensaver)
 
 ```sh
 brew install --formula tunnel-screensaver/tap/tunnel-screensaver

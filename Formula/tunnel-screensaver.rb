@@ -1,7 +1,7 @@
 class TunnelScreensaver < Formula
   desc "Procedural wormhole and underground tunnel screensaver"
-  homepage "https://github.com/mattkapus/tunnel-screensaver"
-  url "https://github.com/mattkapus/tunnel-screensaver/archive/refs/tags/v1.0.0.tar.gz"
+  homepage "https://github.com/tunnel-screensaver/tunnel-screensaver"
+  url "https://github.com/tunnel-screensaver/tunnel-screensaver/archive/refs/tags/v1.0.0.tar.gz"
   version "1.0.0"
   sha256 "304f2b79cf5b41b9922917a7b40ca455e63645674138cb58c6e0c6b1899cfb6c"
   license "MIT"
