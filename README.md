@@ -1,22 +1,41 @@
 # Homebrew tap for Tunnel Screensaver
 
-Build and install Matthew Kapus’s Tunnel Screensaver for your macOS user account. The screensaver is built and signed locally on your Mac.
+Install Matthew Kapus’s prebuilt Tunnel Screensaver on an **Apple silicon Mac running macOS 27 or later**. The cask downloads the compiled screensaver and its Metal shaders from GitHub. You can install it without Xcode.
 
 ## Install
 
-You’ll need Homebrew, an Apple silicon Mac running macOS 27 or later, Xcode 27.2 or later, and Xcode’s Metal Toolchain. Install the toolchain in **Xcode → Settings → Components**. [Apple’s Metal Toolchain instructions](https://developer.apple.com/documentation/xcode/downloading-and-installing-additional-xcode-components)
+1. Close System Settings. If you installed Tunnel Screensaver from a ZIP or the source formula, use Finder to move that copy of **Tunnel Screensaver.saver** out of `~/Library/Screen Savers` before installing the cask.
+2. In Terminal, run:
 
-Close System Settings and run these two commands in Terminal.
+   ```sh
+   brew install --cask mattkapus/tap/tunnel-screensaver
+   ```
 
-```sh
-brew install mattkapus/tap/tunnel-screensaver
-tunnel-screensaver-install
-```
+3. Open **System Settings → Wallpaper → Screen Saver → Other** and select **Tunnel Screensaver**. Click **Options** to see it run.
 
-Open **System Settings → Wallpaper → Screen Saver → Other** and select **Tunnel Screensaver**. The installer places the built bundle in `~/Library/Screen Savers`. An Apple Developer membership is unnecessary for a local build. [Screensaver source and manual build guide](https://github.com/mattkapus/tunnel-screensaver)
+The build is locally signed and has no Apple notarization. If macOS asks for approval, follow the screensaver’s **Open Anyway** instructions. [macOS approval steps](https://github.com/mattkapus/tunnel-screensaver#if-macos-asks-for-approval)
 
 ## Update or remove
 
-After `brew upgrade tunnel-screensaver`, close System Settings and run `tunnel-screensaver-install` again.
+Close System Settings before updating or removing the screensaver.
 
-To remove it, close System Settings and move **Tunnel Screensaver.saver** from `~/Library/Screen Savers` to the Trash. Run `brew uninstall tunnel-screensaver` to remove the Homebrew files.
+Update to the latest version in the tap.
+
+```sh
+brew upgrade --cask mattkapus/tap/tunnel-screensaver
+```
+
+Remove the cask-managed copy.
+
+```sh
+brew uninstall --cask tunnel-screensaver
+```
+
+## Build from source
+
+The original formula builds version 1.0.0 locally using Xcode and its Metal Toolchain. [Source and manual build guide](https://github.com/mattkapus/tunnel-screensaver#build-the-screensaver)
+
+```sh
+brew install --formula mattkapus/tap/tunnel-screensaver
+tunnel-screensaver-install
+```
