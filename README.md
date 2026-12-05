@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/tunnel-screensaver/tunnel-screensaver/main/docs/branding/tunnel-screensaver-logo.png" width="128" height="128" alt="Blue and violet wormhole logo">
+
 # Homebrew tap for Tunnel Screensaver
 
 Install Matthew Kapus’s prebuilt Tunnel Screensaver on an **Apple silicon Mac running macOS 27 or later**. The cask downloads the compiled screensaver and its Metal shaders from GitHub. You can install it without Xcode.
